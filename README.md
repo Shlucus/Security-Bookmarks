@@ -89,7 +89,7 @@ Everything lands inside one **`Security Toolkit`** folder, so it won't dump 90 n
 Security Toolkit/
 ├── 🔎 OSINT & Recon/
 │   ├── 🔭 Search Engines                  → urlscan.io, Wayback Machine, Shodan, Censys, ZoomEye
-│   ├── 🪪 People, Identity & Breach Data  → OSINT Industries, FaceCheck, HIBP, DeHashed, Breachsense, LeakIX
+│   ├── 🪪 People, Identity & Breach Data  → OSINT Industries, UserSearch, FaceCheck, HIBP, DeHashed, Breachsense, LeakIX
 │   └── 🚨 Threat Intel & Reputation       → AbuseIPDB, Cisco Talos, VirusTotal
 ├── 🌐 Networking & IP Tools                → ifconfig.co, ipinfo.io, Speedtest, WiGLE, DNSdumpster, MXToolbox
 ├── 🧰 Analysis & Utilities/
@@ -142,6 +142,7 @@ Eight top-level folders now. `CTF & Practice Labs` moved under `Learning & Commu
 | Tool | What it's for |
 |---|---|
 | [OSINT Industries](https://app.osint.industries/) | Phone and email identity lookups |
+| [UserSearch](https://usersearch.com/) | Professional username, email and phone research across public and premium data in one platform. Limited free username searches need no account; full access requires an approved professional account (18+), and premium data is paid. |
 | [FaceCheck](https://facecheck.id/) | Reverse image and facial recognition search |
 | [Have I Been Pwned](https://haveibeenpwned.com/) | Checks if an email's shown up in a breach |
 | [DeHashed](https://dehashed.com/) | Breach data search engine |
